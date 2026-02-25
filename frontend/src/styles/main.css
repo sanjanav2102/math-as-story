@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f4f7fb;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.title {
+  color: #34495e;
+}
+
+.story-container {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 60%;
+  margin: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.scene {
+  margin-bottom: 20px;
+}
+
+.bear {
+  font-size: 60px;
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+  100% { transform: translateY(0); }
+}
+
+.scene-text {
+  font-size: 20px;
+  color: #555;
+}
+
+.challenge {
+  margin-top: 20px;
+}
+
+.visual-math {
+  font-size: 30px;
+  margin: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background: #6c8cff;
+  color: white;
+  cursor: pointer;
+}
+
+.reward-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.reward-box {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+}
