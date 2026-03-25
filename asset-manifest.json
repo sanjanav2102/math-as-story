@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/math-as-story/static/css/main.468ab5f0.css",
-    "main.js": "/math-as-story/static/js/main.6c2f4ccb.js",
+    "main.css": "/math-as-story/static/css/main.e4b4d0d3.css",
+    "main.js": "/math-as-story/static/js/main.61f9d7eb.js",
     "index.html": "/math-as-story/index.html",
-    "main.468ab5f0.css.map": "/math-as-story/static/css/main.468ab5f0.css.map",
-    "main.6c2f4ccb.js.map": "/math-as-story/static/js/main.6c2f4ccb.js.map"
+    "main.e4b4d0d3.css.map": "/math-as-story/static/css/main.e4b4d0d3.css.map",
+    "main.61f9d7eb.js.map": "/math-as-story/static/js/main.61f9d7eb.js.map"
   },
   "entrypoints": [
-    "static/css/main.468ab5f0.css",
-    "static/js/main.6c2f4ccb.js"
+    "static/css/main.e4b4d0d3.css",
+    "static/js/main.61f9d7eb.js"
   ]
 }
